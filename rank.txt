@@ -291,3 +291,4 @@ ag-ui-protocol/ag-ui
 elementalsouls/Claude-BugHunter
 cursor/plugins
 Niko1221/Strata
+RinDig/icm-architect
