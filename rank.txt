@@ -292,3 +292,4 @@ elementalsouls/Claude-BugHunter
 cursor/plugins
 Niko1221/Strata
 RinDig/icm-architect
+langbot-app/LangBot
