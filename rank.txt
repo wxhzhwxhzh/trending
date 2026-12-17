@@ -295,3 +295,4 @@ RinDig/icm-architect
 langbot-app/LangBot
 mksglu/context-mode
 BitterSecurity/Decepticon
+openai/plugins
