@@ -297,3 +297,4 @@ mksglu/context-mode
 BitterSecurity/Decepticon
 openai/plugins
 google/GNM
+sickn33/agentic-awesome-skills
