@@ -299,3 +299,4 @@ openai/plugins
 google/GNM
 sickn33/agentic-awesome-skills
 NVIDIA/NOCA
+mlflow/mlflow
